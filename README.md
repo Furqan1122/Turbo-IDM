@@ -1,26 +1,24 @@
 <div align="center">
 
-<img src="images/logo.png" alt="Turbo IDM logo" width="120">
+<a href="https://turboidm.com"><img src="images/hero.png" alt="Turbo IDM, a free download manager for Windows 10 and 11" width="100%"></a>
 
-# Turbo IDM
+<br><br>
 
-**Free download manager for Windows 10 and 11**
+[![Download for Windows](https://img.shields.io/badge/Download%20for%20Windows-f97316?style=for-the-badge&logo=windows&logoColor=white)](https://turboidm.com/download)
+&nbsp;
+[![Website](https://img.shields.io/badge/turboidm.com-0b3fb0?style=for-the-badge&logo=googlechrome&logoColor=white)](https://turboidm.com)
 
-Faster downloads with up to 32 connections, pause and resume, video download and browser integration.
-No ads, no trial period, no license key.
+![Version](https://img.shields.io/github/v/release/Furqan1122/Turbo-IDM?label=version&color=0b3fb0)
+![Downloads](https://img.shields.io/github/downloads/Furqan1122/Turbo-IDM/total?color=f97316)
+![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078D6)
+![Price](https://img.shields.io/badge/price-free-2ea44f)
+![Ads](https://img.shields.io/badge/ads-none-2ea44f)
 
-[![Download](https://img.shields.io/badge/Download-Turbo%20IDM-f97316?style=for-the-badge&logo=windows&logoColor=white)](https://turboidm.com/download)
-[![Website](https://img.shields.io/badge/Website-turboidm.com-0b1f4f?style=for-the-badge)](https://turboidm.com)
-
-![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-0078D6)
-![Price](https://img.shields.io/badge/Price-Free-2ea44f)
-![Version](https://img.shields.io/badge/Version-1.3.4-blue)
-
-<br>
-
-<img src="images/screenshot-1.png" alt="Turbo IDM main window with all downloads in one list" width="900">
+**[Features](#features)** &nbsp;·&nbsp; **[Screenshots](#screenshots)** &nbsp;·&nbsp; **[Download](#download-and-install)** &nbsp;·&nbsp; **[Questions](#questions-and-answers)** &nbsp;·&nbsp; **[Website](https://turboidm.com)**
 
 </div>
+
+<br>
 
 ## About
 
@@ -45,6 +43,8 @@ A browser extension for Chrome, Edge and Brave sends downloads and web videos st
 | 🌙 | **When finished** | Put the PC to sleep or shut it down after the downloads end |
 
 ## Screenshots
+
+<div align="center"><img src="images/screenshot-1.png" alt="Turbo IDM main window with all downloads in one list" width="100%"></div>
 
 <table>
   <tr>
