@@ -4,15 +4,15 @@
 
 <br><br>
 
-[![Download for Windows](https://img.shields.io/badge/Download%20for%20Windows-f97316?style=for-the-badge&logo=windows&logoColor=white)](https://turboidm.com/download)
-&nbsp;
-[![Website](https://img.shields.io/badge/turboidm.com-0b3fb0?style=for-the-badge&logo=googlechrome&logoColor=white)](https://turboidm.com)
+<a href="https://turboidm.com/download"><img src="images/btn-download.png" alt="Download for Windows" height="52"></a>
+&nbsp;&nbsp;
+<a href="https://turboidm.com"><img src="images/btn-website.png" alt="turboidm.com" height="52"></a>
 
-![Version](https://img.shields.io/github/v/release/Furqan1122/Turbo-IDM?label=version&color=0b3fb0)
-![Downloads](https://img.shields.io/github/downloads/Furqan1122/Turbo-IDM/total?color=f97316)
-![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078D6)
-![Price](https://img.shields.io/badge/price-free-2ea44f)
-![Ads](https://img.shields.io/badge/ads-none-2ea44f)
+<br><br>
+
+<img src="images/badges.png" alt="Version 1.3.4, Windows 10 and 11, free, no ads, no license key" height="28">
+
+<br><br>
 
 **[Features](#features)** &nbsp;·&nbsp; **[Screenshots](#screenshots)** &nbsp;·&nbsp; **[Download](#download-and-install)** &nbsp;·&nbsp; **[Questions](#questions-and-answers)** &nbsp;·&nbsp; **[Website](https://turboidm.com)**
 
