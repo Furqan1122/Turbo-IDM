@@ -12,7 +12,7 @@
 
 <br><br>
 
-<img src="images/badges.png" alt="Version 1.3.4, Windows 10 and 11, free, no ads, no license key" height="28">
+<img src="images/badges.png" alt="Version 1.3.5, Windows, free, no ads, no license key" height="28">
 
 <br><br>
 
@@ -36,11 +36,15 @@ The [Turbo IDM browser extension](https://chromewebstore.google.com/detail/turbo
 | ⏯️ | **Pause and resume** | Continues after a restart, crash or lost connection, when the server supports it |
 | 🔗 | **Refresh download link** | Gives an expired download a new link and keeps the progress |
 | 🎬 | **Video download** | Choose the quality from 4K down to 480p, or save audio only as MP3 or M4A |
+| 💬 | **Subtitles** | Saves the subtitles of a video next to it as an .srt file |
 | 🌐 | **Browser integration** | Extension for Chrome, Edge and Brave catches downloads and videos on the page |
 | 📋 | **Queue and scheduler** | Queue downloads and start them every day at a set time |
 | 🚦 | **Speed limit** | Limit the total speed or the speed of one download |
 | 📁 | **Automatic folders** | Sorts files by type: Compressed, Documents, Music, Video, Programs |
 | 🕘 | **History** | Search past downloads and export them as CSV |
+| 📊 | **Statistics** | Shows how much you downloaded per day, month and category |
+| 🌗 | **Dark theme** | Light, dark or the same as Windows |
+| 🗣️ | **Eight languages** | English, Spanish, Portuguese (Brazil), German, Russian, Turkish, Indonesian and Vietnamese |
 | ✅ | **File check** | Verify a file with SHA-256 or MD5 |
 | 🌙 | **When finished** | Put the PC to sleep or shut it down after the downloads end |
 
@@ -76,7 +80,7 @@ The [Turbo IDM browser extension](https://chromewebstore.google.com/detail/turbo
 ## Download and install
 
 1. Download the latest version from **[turboidm.com/download](https://turboidm.com/download)** or from the [Releases](../../releases) page of this repository.
-2. Unzip the file and run `Turbo-IDM-Setup-1.3.4.exe`.
+2. Unzip the file and run `Turbo-IDM-Setup-1.3.5.exe`.
 3. Add the browser extension to Chrome, Edge or Brave from the **[Chrome Web Store](https://chromewebstore.google.com/detail/turbo-idm-integration/nibjfgnemnebhcbpocejhicfoeefbfjk)**. You can also install it by hand from the `Turbo IDM Extension` folder in the ZIP.
 
 The full guide with pictures is on the website: [How to install Turbo IDM](https://turboidm.com/how-to-install).
