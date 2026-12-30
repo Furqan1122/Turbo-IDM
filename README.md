@@ -1,10 +1,12 @@
 <div align="center">
 
-<a href="https://turboidm.com"><img src="images/hero.png" alt="Turbo IDM, a free download manager for Windows 10 and 11" width="100%"></a>
+<a href="https://turboidm.com"><img src="images/hero.png" alt="Turbo IDM, a free download manager for Windows" width="100%"></a>
 
 <br><br>
 
 <a href="https://turboidm.com/download"><img src="images/btn-download.png" alt="Download for Windows" height="52"></a>
+&nbsp;&nbsp;
+<a href="https://chromewebstore.google.com/detail/turbo-idm-integration/nibjfgnemnebhcbpocejhicfoeefbfjk"><img src="images/btn-extension.png" alt="Get the Chrome extension" height="52"></a>
 &nbsp;&nbsp;
 <a href="https://turboidm.com"><img src="images/btn-website.png" alt="turboidm.com" height="52"></a>
 
@@ -24,7 +26,7 @@
 
 Turbo IDM is a download manager for Windows. It splits each file into several parts and downloads them at the same time, so large files often arrive faster than in the browser. Downloads can be paused, resumed after a restart, queued, scheduled and sorted into folders by file type.
 
-A browser extension for Chrome, Edge and Brave sends downloads and web videos straight to the desktop app.
+The [Turbo IDM browser extension](https://chromewebstore.google.com/detail/turbo-idm-integration/nibjfgnemnebhcbpocejhicfoeefbfjk) for Chrome, Edge and Brave sends downloads and web videos straight to the desktop app.
 
 ## Features
 
@@ -75,13 +77,13 @@ A browser extension for Chrome, Edge and Brave sends downloads and web videos st
 
 1. Download the latest version from **[turboidm.com/download](https://turboidm.com/download)** or from the [Releases](../../releases) page of this repository.
 2. Unzip the file and run `Turbo-IDM-Setup-1.3.4.exe`.
-3. Add the browser extension from the `Turbo IDM Extension` folder to Chrome, Edge or Brave. The file `How to install.html` in the ZIP shows how.
+3. Add the browser extension to Chrome, Edge or Brave from the **[Chrome Web Store](https://chromewebstore.google.com/detail/turbo-idm-integration/nibjfgnemnebhcbpocejhicfoeefbfjk)**. You can also install it by hand from the `Turbo IDM Extension` folder in the ZIP.
 
 The full guide with pictures is on the website: [How to install Turbo IDM](https://turboidm.com/how-to-install).
 
 ## Requirements
 
-- Windows 10 or Windows 11
+- Windows
 - For the extension: Google Chrome 111 or newer, Microsoft Edge or Brave
 
 ## Questions and answers
@@ -128,6 +130,6 @@ This repository holds the description, screenshots and release files of Turbo ID
 
 ### 🌐 Website: [turboidm.com](https://turboidm.com)
 
-[Download](https://turboidm.com/download) · [Features](https://turboidm.com/features) · [How to install](https://turboidm.com/how-to-install) · [Privacy policy](https://turboidm.com/privacy-policy) · [Terms](https://turboidm.com/terms)
+[Download](https://turboidm.com/download) · [Chrome extension](https://chromewebstore.google.com/detail/turbo-idm-integration/nibjfgnemnebhcbpocejhicfoeefbfjk) · [Features](https://turboidm.com/features) · [How to install](https://turboidm.com/how-to-install) · [Privacy policy](https://turboidm.com/privacy-policy) · [Terms](https://turboidm.com/terms)
 
 </div>
